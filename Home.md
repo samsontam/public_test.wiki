@@ -1,5 +1,4 @@
-Public test repo
-# Title
+# Public test repo
 
 ## Overview
 | Projects | Owners | Comments |
@@ -15,7 +14,8 @@ Instructions on Getting Access
 
 ### Training
 Go to the following link for info:
-<a href="www.stackoverflow.com"></a>
 
-## licens
+<a href="www.stackoverflow.com"><alt="Stack overflow link" /></a>
+
+## license
 License info goes here
