@@ -15,7 +15,7 @@ Instructions on Getting Access
 ### Training
 Go to the following link for info:
 
-<a href="www.stackoverflow.com"><alt="Stack overflow link" /></a>
+<a href="http://www.stackoverflow.com">Stack overflow link</a>
 
 ## license
 License info goes here
